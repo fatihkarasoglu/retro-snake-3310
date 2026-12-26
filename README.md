@@ -2,7 +2,7 @@
 
 A retro handheld Snake game inspired by the classic 3310 monochrome LCD experience, built with React 19, TypeScript, and Vite.
 
-**Live Demo:** https://fatihkarasoglu.github.io/snake-game-with-react/
+**Live Demo:** https://fatihkarasoglu.github.io/retro-snake-3310/
 
 ## Features
 
