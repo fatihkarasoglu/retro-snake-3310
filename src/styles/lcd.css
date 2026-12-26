@@ -1,0 +1,274 @@
+.lcd-glass {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--lcd-bg);
+  color: var(--lcd-ink);
+  font-family: var(--font-lcd);
+  border-radius: 8px;
+  border: 2px solid #495749;
+  box-shadow:
+    inset 0 3px 8px rgba(15, 56, 15, 0.3),
+    inset 0 0 0 1px rgba(15, 56, 15, 0.2);
+  overflow: hidden;
+  touch-action: none;
+  position: relative;
+}
+
+.lcd-hud {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  padding: 5px 7px 4px;
+  border-bottom: 1px solid var(--lcd-ink);
+  font-size: 11px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+  letter-spacing: 0.02em;
+  background: rgba(15, 56, 15, 0.04);
+}
+
+.lcd-hud-group {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.lcd-score {
+  font-weight: 700;
+}
+
+.lcd-tag {
+  padding: 1px 4px;
+  border: 1px solid var(--lcd-ink);
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.lcd-bonus-meter {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.lcd-bonus-bar {
+  width: 38px;
+  height: 8px;
+  padding: 1px;
+  border: 1px solid var(--lcd-ink);
+  background: var(--lcd-bg);
+  display: block;
+}
+
+.lcd-bonus-fill {
+  display: block;
+  height: 100%;
+  background: var(--lcd-ink);
+}
+
+.lcd-bonus-count {
+  font-size: 10px;
+  font-weight: 700;
+  min-width: 15px;
+  text-align: right;
+}
+
+.lcd-high {
+  font-size: 10px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.lcd-stage {
+  position: relative;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.lcd-canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+.lcd-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px;
+  background: rgba(155, 188, 15, 0.9);
+}
+
+.lcd-card {
+  width: 90%;
+  max-width: 276px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 12px;
+  background: var(--lcd-bg);
+  border: 2px solid var(--lcd-ink);
+  box-shadow: 2px 2px 0 var(--lcd-ink);
+}
+
+.lcd-menu-card {
+  width: 94%;
+  max-width: 292px;
+  gap: 7px;
+  padding: 9px 10px;
+}
+
+.lcd-title {
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  line-height: 1.1;
+  padding-left: 0.14em;
+}
+
+.lcd-menu-row {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  padding: 3px 4px;
+  border: 1px solid transparent;
+}
+
+.lcd-menu-row.is-focused {
+  border-color: var(--lcd-ink);
+}
+
+.lcd-menu-label {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  white-space: pre;
+}
+
+.lcd-segmented {
+  display: flex;
+  gap: 4px;
+}
+
+.lcd-chip,
+.lcd-step-btn,
+.lcd-btn,
+.lcd-speed-pip {
+  font-family: var(--font-lcd);
+  cursor: pointer;
+  color: var(--lcd-ink);
+  background: var(--lcd-bg);
+  border: 1px solid var(--lcd-ink);
+  padding: 0;
+}
+
+.lcd-chip {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  padding: 3px 6px;
+  line-height: 1.1;
+}
+
+.lcd-chip.is-active {
+  background: var(--lcd-ink);
+  color: var(--lcd-bg);
+}
+
+.lcd-speed-picker {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.lcd-step-btn {
+  width: 20px;
+  height: 20px;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.lcd-step-btn:active,
+.lcd-btn:active,
+.lcd-chip:active {
+  filter: contrast(1.2);
+}
+
+.lcd-speed-bars {
+  display: flex;
+  align-items: flex-end;
+  gap: 2px;
+  height: 14px;
+}
+
+.lcd-speed-pip {
+  width: 7px;
+  height: 12px;
+  border: 1px solid var(--lcd-ink);
+  background: transparent;
+}
+
+.lcd-speed-pip.is-filled {
+  background: var(--lcd-ink);
+}
+
+.lcd-menu-best,
+.lcd-result-score {
+  font-size: 11px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.05em;
+}
+
+.lcd-new-best {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  padding: 2px 7px;
+  background: var(--lcd-ink);
+  color: var(--lcd-bg);
+}
+
+.lcd-card-actions {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.lcd-btn {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  padding: 5px 12px;
+  line-height: 1.15;
+}
+
+.lcd-btn-primary {
+  background: var(--lcd-ink);
+  color: var(--lcd-bg);
+}
+
+.lcd-btn:focus-visible,
+.lcd-chip:focus-visible,
+.lcd-step-btn:focus-visible {
+  outline: 1px dashed var(--lcd-ink);
+  outline-offset: 1px;
+}

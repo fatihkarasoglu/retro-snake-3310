@@ -1,0 +1,106 @@
+:root {
+  --bg-outer: #11161f;
+  --bg-glow: #1f293b;
+  --chassis-top: #2f3c52;
+  --chassis-mid: #273244;
+  --chassis-bottom: #1d2533;
+  --chassis-border: #3d4d66;
+  --bezel-light: #d7dce2;
+  --bezel-mid: #c7cdd4;
+  --bezel-dark: #9ba4b0;
+  --lcd-bg: #9bbc0f;
+  --lcd-grid: #8ead0e;
+  --lcd-mid: #306230;
+  --lcd-ink: #0f380f;
+  --key-surface: #e6ebf1;
+  --key-surface-mid: #cfd6df;
+  --key-surface-dark: #aeb7c4;
+  --key-ambient: #324056;
+  --key-ambient-text: #8392ab;
+  --key-text: #182130;
+  --font-lcd: 'JetBrains Mono', ui-monospace, 'Cascadia Mono', 'SFMono-Regular', monospace;
+  --font-ui: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100dvh;
+  overflow: hidden;
+  background: radial-gradient(circle at 50% 25%, var(--bg-glow) 0%, var(--bg-outer) 74%);
+  color: #dce3ee;
+  font-family: var(--font-ui);
+  -webkit-font-smoothing: antialiased;
+}
+
+.app-shell {
+  width: 100%;
+  height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(6px, 1.1vh, 10px);
+  padding: clamp(6px, 1.4vh, 14px) 10px;
+  overflow: hidden;
+}
+
+.app-footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  text-align: center;
+  user-select: none;
+  flex-shrink: 0;
+}
+
+.desktop-hint {
+  margin: 0;
+  font-family: var(--font-lcd);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  color: #8494ad;
+  white-space: nowrap;
+}
+
+.app-credit {
+  margin: 0;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  color: #93a3ba;
+  line-height: 1.3;
+}
+
+.app-credit-link {
+  color: #d6e0ee;
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: rgba(155, 188, 15, 0.45);
+  text-underline-offset: 3px;
+  transition: color 160ms ease, text-decoration-color 160ms ease;
+}
+
+.app-credit-link:hover,
+.app-credit-link:focus-visible {
+  color: var(--lcd-bg);
+  text-decoration-color: var(--lcd-bg);
+  outline: none;
+}
+
+@media (max-width: 767px), (max-height: 670px), (pointer: coarse) {
+  .desktop-hint {
+    display: none;
+  }
+}

@@ -1,0 +1,292 @@
+.phone-chassis {
+  width: min(100%, 412px);
+  max-height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: clamp(6px, 1.1vh, 10px);
+  padding: clamp(10px, 1.6vh, 14px) clamp(12px, 3vw, 16px) clamp(9px, 1.4vh, 13px);
+  border-radius: 34px 34px 44px 44px;
+  background: linear-gradient(165deg, var(--chassis-top) 0%, var(--chassis-mid) 45%, var(--chassis-bottom) 100%);
+  border: 2px solid var(--chassis-border);
+  box-shadow:
+    0 22px 48px rgba(0, 0, 0, 0.55),
+    inset 0 2px 2px rgba(255, 255, 255, 0.16),
+    inset 0 -10px 18px rgba(0, 0, 0, 0.42);
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.phone-top {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.earpiece-dots {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+}
+
+.earpiece-dot {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: #0d121a;
+  box-shadow:
+    inset 0 1px 1px rgba(0, 0, 0, 0.9),
+    0 1px 0 rgba(255, 255, 255, 0.14);
+}
+
+.phone-brand {
+  font-family: var(--font-lcd);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.28em;
+  color: #b5c0d1;
+  text-shadow: 0 1px 1px rgba(0, 0, 0, 0.65);
+  padding-left: 0.28em;
+  line-height: 1;
+}
+
+.screen-bezel {
+  padding: clamp(5px, 0.9vh, 8px);
+  border-radius: 14px 14px 20px 20px;
+  background: linear-gradient(180deg, var(--bezel-light) 0%, var(--bezel-mid) 65%, var(--bezel-dark) 100%);
+  border: 1px solid #e4e9ef;
+  box-shadow:
+    inset 0 1px 1px rgba(255, 255, 255, 0.75),
+    inset 0 -3px 6px rgba(25, 34, 48, 0.3),
+    0 4px 10px rgba(0, 0, 0, 0.35);
+}
+
+.control-strip {
+  display: grid;
+  grid-template-columns: 1fr 1.55fr 1fr;
+  align-items: center;
+  gap: 7px;
+  padding: 0 2px;
+}
+
+.soft-key,
+.navi-key,
+.key-cap-dir,
+.key-cap-center {
+  appearance: none;
+  border: none;
+  cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  transition: transform 60ms ease, box-shadow 60ms ease, filter 60ms ease;
+}
+
+.soft-key {
+  min-height: 44px;
+  min-width: 44px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1px;
+  padding: 4px 6px;
+  border-radius: 14px;
+  background: linear-gradient(180deg, #43536d 0%, #2d394d 100%);
+  color: #e8eff8;
+  border: 1px solid #596c8a;
+  box-shadow:
+    0 3px 0 #131924,
+    0 4px 8px rgba(0, 0, 0, 0.34),
+    inset 0 1px 1px rgba(255, 255, 255, 0.2);
+}
+
+.soft-key-left {
+  border-radius: 12px 18px 18px 14px;
+}
+
+.soft-key-right {
+  border-radius: 18px 12px 14px 18px;
+}
+
+.soft-key-main {
+  font-family: var(--font-lcd);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  line-height: 1.1;
+}
+
+.soft-key-sub {
+  font-family: var(--font-lcd);
+  font-size: 9px;
+  font-weight: 600;
+  color: #a6b7cf;
+  line-height: 1;
+}
+
+.navi-key {
+  min-height: 44px;
+  min-width: 44px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  padding: 5px 10px;
+  border-radius: 16px 16px 24px 24px;
+  background: linear-gradient(180deg, #eff4f9 0%, #cdd5df 60%, #aeb8c5 100%);
+  color: var(--key-text);
+  border: 1px solid #f7f9fc;
+  box-shadow:
+    0 3px 0 #151c27,
+    0 5px 10px rgba(0, 0, 0, 0.36),
+    inset 0 1px 2px rgba(255, 255, 255, 0.9);
+}
+
+.navi-key-bar {
+  width: 34px;
+  height: 3px;
+  border-radius: 999px;
+  background: #335c8d;
+  box-shadow: inset 0 1px 1px rgba(0, 0, 0, 0.35);
+}
+
+.navi-key-label {
+  font-family: var(--font-lcd);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  line-height: 1;
+}
+
+.keypad {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6px;
+  padding: 0 4px;
+}
+
+.key-cap {
+  min-height: 44px;
+  min-width: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  border-radius: 14px 14px 18px 18px;
+  font-family: var(--font-lcd);
+}
+
+.key-cap-ambient {
+  background: linear-gradient(180deg, #324056 0%, #242f40 100%);
+  color: var(--key-ambient-text);
+  border: 1px solid #3c4c66;
+  box-shadow:
+    0 2px 0 #151b26,
+    inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  opacity: 0.7;
+}
+
+.key-cap-dir {
+  background: linear-gradient(180deg, var(--key-surface) 0%, var(--key-surface-mid) 65%, var(--key-surface-dark) 100%);
+  color: var(--key-text);
+  border: 1px solid #f4f7fb;
+  box-shadow:
+    0 3px 0 #141b26,
+    0 4px 8px rgba(0, 0, 0, 0.32),
+    inset 0 1px 1px rgba(255, 255, 255, 0.85);
+}
+
+.key-cap-center {
+  background: linear-gradient(180deg, #d7e0eb 0%, #b8c4d4 70%, #99a7ba 100%);
+  color: #131c29;
+  border: 1px solid #e7edf5;
+  box-shadow:
+    0 3px 0 #141b26,
+    0 4px 8px rgba(0, 0, 0, 0.32),
+    inset 0 1px 1px rgba(255, 255, 255, 0.75);
+}
+
+.key-digit {
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.key-arrow {
+  font-size: 12px;
+  line-height: 1;
+  color: #1f3d66;
+}
+
+.soft-key:active,
+.navi-key:active,
+.key-cap-dir:active,
+.key-cap-center:active {
+  transform: translateY(2px);
+  box-shadow:
+    0 1px 0 #121822,
+    0 2px 4px rgba(0, 0, 0, 0.35),
+    inset 0 2px 3px rgba(0, 0, 0, 0.2);
+}
+
+.soft-key:focus-visible,
+.navi-key:focus-visible,
+.key-cap-dir:focus-visible,
+.key-cap-center:focus-visible {
+  outline: 2px solid var(--lcd-bg);
+  outline-offset: 2px;
+}
+
+.phone-mic {
+  width: 24px;
+  height: 3px;
+  margin: 0 auto;
+  border-radius: 999px;
+  background: #10151e;
+  box-shadow: inset 0 1px 1px rgba(0, 0, 0, 0.9), 0 1px 0 rgba(255, 255, 255, 0.12);
+}
+
+@media (min-width: 768px) and (pointer: fine) {
+  .soft-key,
+  .navi-key {
+    min-height: 38px;
+  }
+
+  .key-cap {
+    min-height: 38px;
+  }
+}
+
+@media (max-height: 700px) {
+  .phone-chassis {
+    width: min(100%, 364px);
+    gap: 6px;
+    padding: 9px 12px 8px;
+    border-radius: 28px 28px 36px 36px;
+  }
+
+  .phone-top {
+    gap: 3px;
+  }
+
+  .screen-bezel {
+    padding: 5px;
+  }
+
+  .keypad {
+    gap: 5px;
+  }
+
+  .phone-mic {
+    display: none;
+  }
+}
+
+@media (max-height: 645px) {
+  .phone-chassis {
+    width: min(100%, 340px);
+  }
+}
