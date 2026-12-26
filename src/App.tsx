@@ -1,19 +1,22 @@
-import { LcdScreen } from './components/LcdScreen'
-import { PhoneChassis } from './components/PhoneChassis'
-import { useKeyboardControls, useSwipeControls } from './hooks/useInputControls'
-import { useSnakeGame } from './hooks/useSnakeGame'
+import { LcdScreen } from "./components/LcdScreen";
+import { PhoneChassis } from "./components/PhoneChassis";
+import {
+  useKeyboardControls,
+  useSwipeControls,
+} from "./hooks/useInputControls";
+import { useSnakeGame } from "./hooks/useSnakeGame";
 
 export default function App() {
-  const game = useSnakeGame()
+  const game = useSnakeGame();
 
   useKeyboardControls({
     onDirection: game.handleDirection,
     onNavi: game.handleNaviAction,
     onMenu: game.openMenu,
     onRestart: game.restart,
-  })
+  });
 
-  const swipeHandlers = useSwipeControls(game.handleDirection)
+  const swipeHandlers = useSwipeControls(game.handleDirection);
 
   return (
     <main className="app-shell">
@@ -44,7 +47,7 @@ export default function App() {
       <footer className="app-footer">
         <p className="desktop-hint">Arrows / WASD · Space Pause · R Restart</p>
         <p className="app-credit">
-          Crafted by{' '}
+          Crafted by{" "}
           <a
             className="app-credit-link"
             href="https://fatihkarasoglu.github.io/portfolio/"
@@ -54,7 +57,10 @@ export default function App() {
             Fatih Karaşoğlu
           </a>
         </p>
+        <p className="app-dedication">
+          Ahmet KUCAK&apos;a, hatırına hürmetle...
+        </p>
       </footer>
     </main>
-  )
+  );
 }
