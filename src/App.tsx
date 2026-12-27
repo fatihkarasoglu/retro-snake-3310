@@ -58,7 +58,7 @@ export default function App() {
           </a>
         </p>
         <p className="app-dedication">
-          Ahmet KUCAK&apos;a, hatırına hürmetle...
+          Ahmet ve Nalan&apos;a, hatırınıza hürmetle...
         </p>
       </footer>
     </main>
